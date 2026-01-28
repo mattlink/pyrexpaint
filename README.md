@@ -4,7 +4,7 @@
 # Details
 `pyrexpaint` is a small API for loading .xp files into python programs. So small, there is a single function provided called `load`.
 
-An .xp file is the custom binary format used by the ASCII art editor [REXPaint](https://www.gridsagegames.com/rexpaint/index.html).
+An .xp file is the custom binary format used by the ASCII art editor [REXPaint](https://www.gridsagegames.com/rexpaint/index.html). REXPaint is popular among roguelike and ASCII game developers for creating tile-based graphics and sprites. With pyrexpaint, you can load these assets into Python programs for rendering with libraries like ncurses or blessed.
 
 
 # Installation
